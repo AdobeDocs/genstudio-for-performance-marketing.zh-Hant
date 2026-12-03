@@ -36,7 +36,7 @@ ht-degree: 1%
 
 1. 開啟您要使用範本的專案。
 1. 移至&#x200B;**[!UICONTROL 更多]** > **[!UICONTROL 設定]**。
-1. Select **[!UICONTROL 在**[!UICONTROL &#x200B;廣告名稱範本&#x200B;]**旁設定]**。
+1. Select **[!UICONTROL 在**&#x200B;[!UICONTROL &#x200B;廣告名稱範本&#x200B;]&#x200B;**旁設定]**。
 
    如果範本已經存在，請開啟&#x200B;**[!UICONTROL 廣告名稱範本]**，然後選取&#x200B;**[!UICONTROL 建立範本]**。
 
