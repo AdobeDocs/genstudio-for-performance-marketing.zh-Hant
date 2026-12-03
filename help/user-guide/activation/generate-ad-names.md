@@ -2,9 +2,9 @@
 title: 產生廣告名稱
 description: 瞭解如何設定命名範本、產生一致的廣告名稱，以及在將廣告傳送至您支援的啟用平台之前檢閱或自訂名稱。
 role: User
-source-git-commit: 888a9509ed1c3705f67fbf541b38a49b7890ac7d
+source-git-commit: ebcabe360365478cdfcd52497049c2678c531810
 workflow-type: tm+mt
-source-wordcount: '1746'
+source-wordcount: '1872'
 ht-degree: 1%
 ---
 
@@ -36,11 +36,15 @@ ht-degree: 1%
 
 1. 開啟您要使用範本的專案。
 1. 移至&#x200B;**[!UICONTROL 更多]** > **[!UICONTROL 設定]**。
-1. 選取&#x200B;**[!UICONTROL 廣告名稱範本]**&#x200B;旁的&#x200B;**[!UICONTROL 設定]**。
+1. Select **[!UICONTROL 在**[!UICONTROL &#x200B;廣告名稱範本&#x200B;]**旁設定]**。
 
    如果範本已經存在，請開啟&#x200B;**[!UICONTROL 廣告名稱範本]**，然後選取&#x200B;**[!UICONTROL 建立範本]**。
 
-1. 在&#x200B;**[!UICONTROL 上傳檔案]**&#x200B;對話方塊中選取&#x200B;**[!UICONTROL 選取檔案]**。
+   在[設定]中，**[!UICONTROL 設定]**&#x200B;出現在&#x200B;**[!UICONTROL 廣告名稱範本]**&#x200B;旁邊：
+
+   ![使用[設定]按鈕的[設定]中的[廣告名稱範本]區域。](images/ad-naming-01-settings.png)
+
+1. 在&#x200B;**[!UICONTROL 上傳檔案]**&#x200B;對話方塊中的Select **[!UICONTROL Select檔案]**。
 1. 選擇您的Excel檔案。
 
    或者，將檔案拖曳至上傳區域。 **[!UICONTROL 分析您的試算表……]**&#x200B;出現時，欄位和值會對應到您的範本。 請稍等幾分鐘以完成分析。
@@ -48,6 +52,10 @@ ht-degree: 1%
 1. 檢閱欄位、允許值和&#x200B;**[!UICONTROL 廣告名稱預覽]**。
 
    預覽使用範例值，而不是特定廣告的詳細資訊。
+
+   編輯器會顯示擷取範本的預覽、分隔符號、排序欄位、規則和平台選取器：
+
+   ![具有廣告名稱預覽、底線分隔符號、12個已排序欄位、範本規則、偏好平台以及「儲存並取消」控制項的命名範本編輯器。](images/ad-naming-04-template-editor.png)
 
 1. 選取&#x200B;**[!UICONTROL 「儲存」]**。
 
@@ -81,7 +89,9 @@ ht-degree: 1%
 
    在`creativeVersion`任意文字欄位中輸入此範例規則： `Use the experience name as a starting value, with spaces removed.`
 
-1. 在欄位對話方塊中選取&#x200B;**[!UICONTROL 儲存]**。
+   ![編輯欄位對話方塊，其「型別」設為「任意文字」、「名稱」設為creativeVersion、使用移除空格之體驗名稱的範例規則，以及「儲存」按鈕。](images/ad-naming-06-free-text-field.png)
+
+1. 在欄位對話方塊中，Select **[!UICONTROL 儲存]**。
 
    對任何其他需要變更的欄位重複該欄位檢閱。
 
@@ -89,7 +99,7 @@ ht-degree: 1%
 
    例如，輸入`Remove spaces from Product and Campaign values.`
 
-1. 選取頁面頂端的&#x200B;**[!UICONTROL 儲存]**。
+1. Select **[!UICONTROL 在頁面頂端儲存]**。
 
 預覽會反映更新的欄位順序和分隔符號。 若要檢查您儲存的變更，請重新開啟範本。
 
@@ -105,7 +115,7 @@ ht-degree: 1%
 1. 移至&#x200B;**[!UICONTROL 更多]** > **[!UICONTROL 設定]** > **[!UICONTROL 廣告名稱範本]**。
 1. 開啟範本旁邊的三個點功能表。
 1. 選取&#x200B;**[!UICONTROL 編輯]**。
-1. 在編輯器底部的&#x200B;**[!UICONTROL 偏好的平台]**&#x200B;下選取一或多個平台。
+1. 在編輯器底部的&#x200B;**[!UICONTROL 偏好的平台]**&#x200B;底下，Select有一或多個平台。
 1. 選取&#x200B;**[!UICONTROL 「儲存」]**。
 
 每個平台在每個專案中都有一個預設範本。 您可以將相同的範本指派給數個平台。
@@ -133,11 +143,15 @@ ht-degree: 1%
 1. 將您的體驗新增至啟用。
 1. 完成平台設定及所有必要資訊，包括復本、call-to-action (CTA)和網站URL。
 1. 檢查體驗是否具備您的命名慣例所需的中繼資料。
-1. 選取啟用表格上方的&#x200B;**[!UICONTROL 產生廣告名稱]**。
+1. Select **[!UICONTROL 在啟用表格上方產生廣告名稱]**。
 
    等待&#x200B;**[!UICONTROL 產生廣告名稱]**&#x200B;完成，再檢閱結果。
 
 1. 檢閱&#x200B;**[!UICONTROL 廣告名稱]**&#x200B;欄。
+
+   此範例顯示&#x200B;**[!UICONTROL 產生廣告名稱]**、標示為&#x200B;**[!UICONTROL 準備啟動]**&#x200B;的資料列，以及&#x200B;**[!UICONTROL 傳送至平台]**。 顯示的廣告名稱會遭截斷。
+
+   ![啟用資料表，內含四個Meta影像廣告，標示為[準備啟用]、[產生廣告名稱]和[傳送至平台]控制項。](images/ad-naming-11-ready-to-activate.png)
 
 產生會套用至具有指派範本之平台上的所有廣告，但具有[自訂名稱覆寫](#use-a-custom-ad-name)的廣告除外。 開啟表格時，不會自動產生名稱。
 
@@ -153,8 +167,8 @@ ht-degree: 1%
 
 ![含有遺失值警告的啟用表格、廣告名稱欄中反白顯示的市場預留位置，以及需要注意狀態。](images/ad-names-missing-values.png)
 
-1. 在啟用表格中選取廣告列。
-1. 選取&#x200B;**[!UICONTROL 編輯廣告名稱]**。
+1. 在啟用表格中Select廣告列。
+1. Select **[!UICONTROL 編輯廣告名稱]**。
 1. 更新相關的下拉式清單或文字欄位。
 1. 選取&#x200B;**[!UICONTROL 「儲存」]**。
 
@@ -166,8 +180,8 @@ ht-degree: 1%
 
 相同平台上的相同廣告名稱會標籤為可能的重複專案。
 
-1. 選取其中一個受影響的廣告。
-1. 選取&#x200B;**[!UICONTROL 編輯廣告名稱]**。
+1. Select其中一個受影響的廣告。
+1. Select **[!UICONTROL 編輯廣告名稱]**。
 1. 變更名稱，使兩個名稱不同。
 1. 選取&#x200B;**[!UICONTROL 「儲存」]**。
 
@@ -177,8 +191,8 @@ ht-degree: 1%
 
 使用大量編輯可套用共用校正，同時保留不同廣告之間的值。
 
-1. 使用廣告列核取方塊來選取廣告。
-1. 從選取工具列選取&#x200B;**[!UICONTROL 編輯廣告名稱]**。
+1. 使用廣告列核取方塊Select廣告。
+1. Select **[!UICONTROL 從選取工具列編輯廣告名稱]**。
 1. 只變更在選取的廣告中需要相同值的欄位。
 
    **[!UICONTROL 混合值]**&#x200B;表示選取的廣告目前的欄位值不同。 保留該欄位不變，以保留每個廣告的值。
@@ -203,8 +217,8 @@ ht-degree: 1%
 
 使用覆寫以自訂名稱取代整個產生的名稱，而不是編輯個別的範本欄位。
 
-1. 選取廣告列。
-1. 選取&#x200B;**[!UICONTROL 編輯廣告名稱]**。
+1. Select廣告列。
+1. Select **[!UICONTROL 編輯廣告名稱]**。
 1. 開啟&#x200B;**[!UICONTROL 覆寫廣告名稱]**。
 1. 輸入自訂名稱。
 1. 選取&#x200B;**[!UICONTROL 「儲存」]**。
@@ -220,7 +234,7 @@ ht-degree: 1%
 1. 開啟&#x200B;**[!UICONTROL 編輯廣告名稱]**。
 1. 關閉&#x200B;**[!UICONTROL 覆寫廣告名稱]**。
 1. 選取&#x200B;**[!UICONTROL 「儲存」]**。
-1. 選取啟用表格上方的&#x200B;**[!UICONTROL 產生廣告名稱]**。
+1. Select **[!UICONTROL 在啟用表格上方產生廣告名稱]**。
 
 此動作也會重新產生表格中其他廣告的名稱，這些廣告具有指派的範本且沒有自訂名稱覆蓋。
 
@@ -228,13 +242,13 @@ ht-degree: 1%
 
 編輯啟動表格時，如果使用的範本已變更或刪除，則會顯示警告。
 
-如果範本已變更，請在重新產生名稱之前檢閱更新的範本。 選取&#x200B;**[!UICONTROL 產生廣告名稱]**&#x200B;以套用它。
+如果範本已變更，請在重新產生名稱之前檢閱更新的範本。 Select **[!UICONTROL 產生廣告名稱]**&#x200B;以套用它。
 
 如果範本已刪除或您需要取代，請遵循下列步驟：
 
 1. 要求系統管理員將取代範本指派給相同專案中受影響的平台。
 1. 返回啟動表格。
-1. 選取&#x200B;**[!UICONTROL 產生廣告名稱]**。
+1. Select **[!UICONTROL 產生廣告名稱]**。
 1. 檢閱更新的名稱。
 
 啟用覆寫的名稱在再生期間保持不變。
